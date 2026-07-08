@@ -25,15 +25,15 @@ SourceFiles=SourceFiles
 InstallPrompt=Установить программу «Поиск в Office»?
 DisplayLicense=
 FinishMessage=Установка завершена. Запустите программу из меню Пуск или с рабочего стола.
-TargetName=O:\Проекты VIBE\OfficeSearch\dist\OfficeSearchRuSetup.exe
+TargetName=O:\Проекты VIBE\OfficeSearchRus\dist\OfficeSearchRuSetup.exe
 FriendlyName=Поиск в Office — установщик
-AppLaunched=cmd.exe
-PostInstallCmd=/c Setup.cmd
+AppLaunched=OfficeSearchRuSetup.exe
+PostInstallCmd=
 AdminQuietInstCmd=
 UserQuietInstCmd=
 
 [SourceFiles]
-SourceFiles0=O:\Проекты VIBE\OfficeSearch\dist\
+SourceFiles0=O:\Проекты VIBE\OfficeSearchRus\dist\
 
 [SourceFiles0]
 %FILE0%=
